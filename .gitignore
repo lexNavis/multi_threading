@@ -1,0 +1,37 @@
+# Executables
+huffman
+huffman_parallel
+
+# Eclipse
+.project
+.cproject
+.settings/
+
+# Not nessesary folders
+Debug/
+includes/
+
+# Object files
+*.o
+*.a
+*.so
+
+# Temp files
+*~
+*.swp
+*.bak
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Debug info
+core
+vgcore.*
+*.dSYM/
+
+# Copies
+*.backup
+*.old
+EOF
